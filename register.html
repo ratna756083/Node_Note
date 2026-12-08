@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Page</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: #e2e8f0;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 500px;
+        margin: 60px auto;
+      }
+
+      .register-box {
+        background: rgba(15, 23, 42, 0.8);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.35);
+      }
+
+      h2 {
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 1.5rem;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-weight: 600;
+      }
+
+      input {
+        padding: 0.9rem 1rem;
+        border-radius: 10px;
+        border: 1px solid rgba(148, 163, 184, 0.3);
+        background: rgba(15, 23, 42, 0.7);
+        color: #fff;
+      }
+
+      input:focus {
+        outline: 2px solid #38bdf8;
+        border-color: transparent;
+      }
+
+      .btn {
+        padding: 0.9rem 1rem;
+        border: none;
+        border-radius: 10px;
+        background: #38bdf8;
+        color: #082f49;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        opacity: 0.95;
+      }
+
+      .text {
+        text-align: center;
+        margin-top: 1rem;
+        color: #cbd5e1;
+      }
+
+      .text a {
+        color: #7dd3fc;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="register-box">
+        <h2>Create Account</h2>
+        <form>
+          <label>
+            Full Name
+            <input type="text" placeholder="Enter your full name" />
+          </label>
+
+          <label>
+            Email
+            <input type="email" placeholder="Enter your email" />
+          </label>
+
+          <label>
+            Password
+            <input type="password" placeholder="Create a password" />
+          </label>
+
+          <label>
+            Confirm Password
+            <input type="password" placeholder="Confirm your password" />
+          </label>
+
+          <button type="submit" class="btn">Register</button>
+        </form>
+
+        <div class="text">
+          Already have an account? <a href="login.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
